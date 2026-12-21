@@ -1,0 +1,30 @@
+26/12/21 15:25:40 INFO SparkContext: Running Spark version 4.0.2
+26/12/21 15:25:40 INFO SparkContext: Java version 21.0.13.1
+26/12/21 15:25:41 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+RDD merged count: 285285
+{
+  "spark_version": "4.0.2",
+  "seed": 42,
+  "train_count": 200016,
+  "test_count": 85269,
+  "train_class_counts": {
+    "1": 3450,
+    "0": 196566
+  },
+  "test_class_counts": {
+    "1": 1434,
+    "0": 83835
+  },
+  "class_weights": {
+    "0": 0.5087756783980953,
+    "1": 28.98782608695652
+  },
+  "ROC_AUC": 0.8022990467677352,
+  "PR_AUC": 0.06015645623932496,
+  "TP": 1092,
+  "TN": 58328,
+  "FP": 25507,
+  "FN": 342,
+  "Precision": 0.041054174968983795,
+  "Recall": 0.7615062761506276
+}
