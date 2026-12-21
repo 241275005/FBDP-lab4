@@ -2,7 +2,7 @@
 
 ## 实验环境与运行方式
 
-使用 PySpark 实现 Spark RDD、Spark SQL 和 Spark ML 三种编程任务，不调用 sklearn、XGBoost 等外部机器学习库。教师的 JAR 目录为仓库组织建议，本实现采用 PySpark 源文件，因而不需要 JAR 编译产物。
+使用 PySpark 实现 Spark RDD、Spark SQL 和 Spark ML 三种编程任务
 
 原始数据为 customer_profile.csv 和 customer_finance.csv，分别包含 10、12 个字段，以 CUST_ID 关联。两个文件各有 285285 条记录，客户号无重复且完全匹配。为避免公开原始客户金融数据，仓库默认不提交 data/。
 
