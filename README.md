@@ -122,9 +122,3 @@ Precision = TP/(TP+FP)，Recall = TP/(TP+FN)。加权训练后识别出约 76.15
 图中的曲线点由 Spark 对模型分类分数累计得到，AUC 标注采用 Spark ML 的精确评价值。曲线为了展示采用抽样点。
 
 ![ROC 与 PR 曲线](docs/roc_pr.png)
-
-如需重新绘图，可在安装 matplotlib 后运行 `python3 src/plot_curves.py`（matplotlib 仅用于绘图，不参与模型训练和指标计算）。
-
-## 复核及提交
-
-实际运行日志摘要与独立校验记录均位于 docs/。课程平台的提交成功网页截图需在实际提交后补充，当前不假设或伪造提交成功。
